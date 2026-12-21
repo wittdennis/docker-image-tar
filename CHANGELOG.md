@@ -2,6 +2,19 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [1.0.42](https://github.com/wittdennis/docker-image-tar/compare/25d02b9b4b1ee23011d38041cd20f1d012b79720..1.0.42) - 2026-12-21
+#### Bug Fixes
+- (**deps**) update debian:13.8 docker digest to db311a2 - ([2574c69](https://github.com/wittdennis/docker-image-tar/commit/2574c697fe6dfae3f3a95c873e21930709de68b6)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.82 - ([c53cee4](https://github.com/wittdennis/docker-image-tar/commit/c53cee4cbe0511c2b51ff8722624e74bff1f6139)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.81 - ([a8e8c8d](https://github.com/wittdennis/docker-image-tar/commit/a8e8c8d593d83b1d48d49cd431519a052feeb474)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.80 - ([0edb08b](https://github.com/wittdennis/docker-image-tar/commit/0edb08b4d64390f4bf0ec09fb02160ef52650c9c)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.79 - ([5c08355](https://github.com/wittdennis/docker-image-tar/commit/5c08355cd845d5f1aaed094a218ab4b18848d60e)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.78 - ([f5a629f](https://github.com/wittdennis/docker-image-tar/commit/f5a629f6b4f2617c9291da6543527bf2222436a1)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.77 - ([56336ec](https://github.com/wittdennis/docker-image-tar/commit/56336ec17b4c3e9239603d16e11012eee8a5532f)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.76 - ([25d02b9](https://github.com/wittdennis/docker-image-tar/commit/25d02b9b4b1ee23011d38041cd20f1d012b79720)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [1.0.41](https://github.com/wittdennis/docker-image-tar/compare/3081f2e5cf86012d25a069572ed646242e0d6db9..1.0.41) - 2026-11-24
 #### Bug Fixes
 - (**deps**) update debian docker tag to v13.8 - ([74c534d](https://github.com/wittdennis/docker-image-tar/commit/74c534dad884d289cbf6c527332977a4978f0fd0)) - wittdennis-renovate[bot]
